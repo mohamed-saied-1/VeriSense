@@ -1,0 +1,25 @@
+# Traditional ML methodology
+
+> **Protocol update (2026-11-07):** The pair classifier is still trained from genuine/impostor pairs, but validation, threshold calibration, test evaluation, and live inference now use versioned `gallery_mean_v1` trials with arithmetic mean aggregation. Any older pair-level threshold description below is historical and superseded. See [GALLERY_VERIFICATION_PROTOCOL.md](GALLERY_VERIFICATION_PROTOCOL.md) for the active protocol, artifact compatibility rules, and limitations. No real-data model was trained during this update.
+
+## Verification vs identification
+
+Identification asks “who is this among everyone?” Verification asks “does this sample match the identity the person claims?” VeriSense forms same-person and different-person feature pairs and classifies each pair. The output is a match score and thresholded decision, not a predicted participant label.
+
+## Versioned descriptors
+
+Feature profile metadata is saved with newly trained artifacts. Older artifacts without that metadata use `legacy_v1`, preserving the extractor expected when they were trained. Current improved extraction parameters, quality checks, dimensions, and preview outputs are documented in [PREPROCESSING_PIPELINES.md](PREPROCESSING_PIPELINES.md).
+
+- **Face:** Improved extraction validates source and crop dimensions, measures sharpness/brightness/contrast/noise, applies mild bilateral denoising only for high estimated noise, conditionally uses CLAHE for lighting/contrast, and attempts eye-line rotation only when Haar eye pairs are plausible. The 128×128 crop yields 8,100 HOG values (9 orientations, 8×8 pixels per cell, 2×2 cells per block, L2-Hys) and 10 uniform LBP histogram bins. Combined size: 8,110.
+- **Voice:** Improved extraction validates decoded finite audio, mixes channels to mono, removes DC, resamples to 16 kHz, measures clipping, runs adaptive energy VAD on 25 ms frames/10 ms hops, trims inactive edges with context, and extracts classical 40-band log-mel/DCT MFCCs plus first deltas. Twenty coefficients each contribute mean and standard deviation; ZCR and RMS mean/std add four values. Total: 84. No noise reduction is applied. Legacy voice uses 20 MFCC means/stds plus ZCR and RMS statistics (44 values).
+- **Fingerprint:** Improved extraction segments foreground, estimates orientation/coherence and ridge period, applies a four-angle Gabor bank, adaptive thresholding, 3×3 morphology, skeletonization, and crossing-number minutiae filtering. Its fixed descriptor has 53 values. A rigid rotation/translation tolerant minutiae matcher exists as a diagnostic helper only; it is not the verification acceptance rule and has not been validated on a fingerprint cohort. Legacy descriptor size is 22 (three response statistics for each of four Gabor angles plus a 10-bin LBP histogram).
+
+## Pair model and metrics
+
+For two vectors, the pair representation concatenates absolute differences, element-wise products, and cosine similarity. A training-only `StandardScaler` feeds either an RBF SVM or Random Forest. The deterministic split assigns participants to disjoint training, validation, and test cohorts before pair construction (at least two participants with repeat samples per cohort, six total). The validation cohort selects a threshold by minimum half-total error; this threshold is frozen before test scoring. New SVMs use a monotonic sigmoid transform of the decision function rather than `SVC(probability=True)`, whose internal pair-level probability calibration is unstable for very small pair sets. That bounded score is not a calibrated probability. With only two evaluation participants, metrics are statistically unreliable; collect more subjects and repeated sessions, and preserve a final test cohort for research claims.
+
+FAR = impostor accepts / impostor attempts. FRR = genuine rejects / genuine attempts. EER is interpolated at the FAR/FRR curve crossing; when all scores are tied, this can be an interpolated point that no empirical threshold realizes and must be described as such. AUC summarizes ranking across thresholds. The validation-selected threshold is not a deployment risk guarantee. See [EVALUATION_REPORT.md](EVALUATION_REPORT.md) for the prior saved result, the EER bug, and why a new real-data evaluation is currently blocked by participant counts. No accuracy is claimed until real consensual data are collected and a subject-disjoint protocol is run.
+
+## Fusion and hierarchy
+
+Feature-level early fusion independently L2-normalizes same-session face and voice vectors, concatenates them, then builds pairwise features for one classifier. It is feature concatenation before classification, not score averaging. Face and voice samples are paired only when participant ID and capture session ID both match. The strict hierarchical endpoint instead applies face AND voice sequentially, each using its own trained pair model, with an optional required fingerprint stage. Command recognition, secure command sessions, and liveness remain future work.

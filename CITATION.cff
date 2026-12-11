@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and cite the original datasets and pretrained models separately."
+title: "VeriSense: Multimodal Biometric Verification"
+authors:
+  - family-names: "Saied"
+    given-names: "Mohamed"
+    affiliation: "Egyptian Chinese University"
+version: "1.0.0"
+repository-code: "https://github.com/mohamed-saied-1/VeriSense"
+type: software
+abstract: "A modular academic research platform for face, fingerprint, speaker verification, and Face + Voice Early Fusion."

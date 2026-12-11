@@ -1,0 +1,4 @@
+# Optional frozen DeepPrint inference runtime. CPU inference is sufficient.
+# The application uses PyTorch tensor transforms, so torchvision is not needed
+# to serve the verified model. Keep this pin out of the base/ECAPA requirements.
+torch==2.15.0

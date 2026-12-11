@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
+<title id="title">VeriSense — Multimodal Biometric Verification</title>
+<desc id="desc">A dark navy and cyan technology banner for the VeriSense biometric verification research platform.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071326"/><stop offset=".55" stop-color="#0A1E3D"/><stop offset="1" stop-color="#101A38"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#0891B2" stop-opacity=".34"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#5B7698" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="430" rx="28" fill="url(#bg)"/><rect width="1600" height="430" rx="28" fill="url(#grid)"/>
+<circle cx="1300" cy="180" r="420" fill="url(#glow)"/>
+<g transform="translate(105 90)">
+  <rect x="0" y="0" width="118" height="118" rx="30" fill="#0D2D50" stroke="#36CDEB" stroke-width="2"/>
+  <path d="M59 20c-19 0-34 15-34 34v10c0 28 15 48 34 48s34-20 34-48V54c0-19-15-34-34-34Z" fill="none" stroke="url(#accent)" stroke-width="5"/>
+  <path d="M43 52c0-9 7-16 16-16s16 7 16 16v18c0 15-7 25-16 25s-16-10-16-25Z" fill="none" stroke="#E0F2FE" stroke-width="3"/>
+  <path d="M16 59h17M85 59h17M59 2v17M59 99v17" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="59" cy="60" r="5" fill="#67E8F9"/>
+</g>
+<text x="260" y="145" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="5">VERISENSE</text>
+<text x="265" y="205" fill="#9FEAF5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="600">MULTIMODAL BIOMETRIC VERIFICATION</text>
+<text x="265" y="260" fill="#C7D2E2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">Face  •  Fingerprint  •  Speaker Verification  •  Early Fusion</text>
+<g transform="translate(265 310)">
+  <rect width="184" height="42" rx="21" fill="#123B56" stroke="#22D3EE" stroke-opacity=".75"/>
+  <text x="92" y="28" fill="#BAF7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">RESEARCH PROJECT</text>
+  <rect x="201" width="205" height="42" rx="21" fill="#1C2850" stroke="#818CF8" stroke-opacity=".8"/>
+  <text x="303" y="28" fill="#D9DDFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">PYTHON + REACT</text>
+</g>
+<g transform="translate(1110 70)" opacity=".9">
+  <circle cx="155" cy="140" r="112" fill="none" stroke="#22D3EE" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="155" cy="140" r="88" fill="none" stroke="#818CF8" stroke-opacity=".5" stroke-width="2" stroke-dasharray="8 9"/>
+  <circle cx="155" cy="140" r="62" fill="#0E3152" stroke="#67E8F9" stroke-width="2"/>
+  <path d="M155 95c-18 0-31 14-31 32v18c0 23 13 40 31 40s31-17 31-40v-18c0-18-13-32-31-32Z" fill="none" stroke="#E0F2FE" stroke-width="4"/>
+  <path d="M139 128c0-9 7-16 16-16s16 7 16 16v17c0 14-7 24-16 24s-16-10-16-24Z" fill="none" stroke="#22D3EE" stroke-width="3"/>
+  <path d="M155 15v35M155 230v35M30 140h35M245 140h35M67 52l25 25M218 203l25 25M243 52l-25 25M92 203l-25 25" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="155" cy="140" r="5" fill="#67E8F9"/>
+</g>
+</svg>

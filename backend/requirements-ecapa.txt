@@ -1,0 +1,10 @@
+# Install after requirements.txt in the dedicated ECAPA runtime environment.
+# These versions were used to load the supplied checkpoint and its sklearn 1.6.1 artifact.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0+cpu
+torchaudio==2.10.0+cpu
+scikit-learn==1.6.1
+speechbrain==1.1.2
+huggingface_hub==0.36.2
+hyperpyyaml==1.2.3
+ruamel.yaml<0.19

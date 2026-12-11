@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+  <title id="title">Legacy face Random Forest ROC curve</title>
+  <desc id="desc">Reconstructed ROC curve from 7 genuine and 8 impostor trials, AUC 0.6339.</desc>
+  <rect width="560" height="360" fill="#071326"/>
+  <text x="280" y="28" text-anchor="middle" fill="#e8eef8" font-family="Arial" font-size="16">Face Random Forest ROC · AUC 0.6339</text>
+  <g stroke="#273c5b" stroke-width="1">
+    <path d="M70 55V290H510"/><path d="M70 231H510M70 172H510M70 113H510M180 55V290M290 55V290M400 55V290"/>
+  </g>
+  <path d="M70 290L510 55" fill="none" stroke="#7788a3" stroke-width="1" stroke-dasharray="5 6"/>
+  <path d="M70 290L70 256.4L70 222.9L70 189.3L125 189.3L180 189.3L180 155.7L235 155.7L290 155.7L400 122.1L455 88.6L455 55L510 55" fill="none" stroke="#138ef2" stroke-width="4"/>
+  <g fill="#9aacc6" font-family="Arial" font-size="11">
+    <text x="70" y="309" text-anchor="middle">0</text><text x="180" y="309" text-anchor="middle">0.25</text><text x="290" y="309" text-anchor="middle">0.50</text><text x="400" y="309" text-anchor="middle">0.75</text><text x="510" y="309" text-anchor="middle">1</text>
+    <text x="58" y="294" text-anchor="end">0</text><text x="58" y="235" text-anchor="end">0.25</text><text x="58" y="176" text-anchor="end">0.50</text><text x="58" y="117" text-anchor="end">0.75</text><text x="58" y="59" text-anchor="end">1</text>
+    <text x="290" y="340" text-anchor="middle">False acceptance rate (FAR)</text>
+    <text transform="translate(18 172) rotate(-90)" text-anchor="middle">True acceptance rate</text>
+  </g>
+  <circle cx="258.6" cy="155.7" r="5" fill="#e0d0a0"/><text x="270" y="149" fill="#e0d0a0" font-family="Arial" font-size="10">Interpolated EER 0.4286</text>
+</svg>

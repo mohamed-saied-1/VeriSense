@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem without sharing private biometric data.
+title: "[Bug]: "
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach face images, voice recordings, fingerprints, credentials, or database files."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ... 2. ... 3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, Python, Node, browser, commit
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: Remove tokens, identifiers, and personal data before posting.

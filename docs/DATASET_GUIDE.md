@@ -1,0 +1,7 @@
+# Dataset collection guide
+
+Obtain explicit informed consent first. Use pseudonymous participant IDs; avoid names in filenames. Enroll multiple people and collect repeated captures over more than one session. For faces vary lighting and modest camera angle; for voice use the same short prompt and a quiet room; import fingerprint images from a compatible scanner and capture the same finger repeatedly. Do not use synthetic data to claim biometric accuracy.
+
+Upload through the local UI. Images are checked for readability and, for face, Haar detection. Voice must be 0.8–20 seconds and non-silent. Uploads are capped at 12 MiB. For each modality, corrected training requires at least six participants with two or more valid samples each: at least two disjoint participants for model fitting, two for validation threshold selection, and two for untouched testing. More participants and multiple sessions are needed for useful evaluation. The API stores original samples locally in project `data/`; deletion of an enrolled participant removes associated sample files. Back up only with participant consent and protect local disk access.
+
+The Verify and Pipeline screens can capture a camera frame and record a microphone sample locally, with file upload as a fallback. The camera landmark marks are alignment guides only; no browser-side face detector or liveness check runs. The browser cannot be assumed to expose an integrated fingerprint reader, so fingerprint input remains an imported scanner image.

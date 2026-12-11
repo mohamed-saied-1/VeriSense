@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+  <title id="title">Original face SVM ROC curve</title>
+  <desc id="desc">The ROC curve is diagonal from zero to one, matching AUC 0.50. All test scores were tied.</desc>
+  <rect width="560" height="360" fill="#071326"/>
+  <text x="280" y="28" text-anchor="middle" fill="#e8eef8" font-family="Arial" font-size="16">Face SVM ROC · AUC 0.50</text>
+  <g stroke="#273c5b" stroke-width="1">
+    <path d="M70 55V290H510"/><path d="M70 231H510M70 172H510M70 113H510M180 55V290M290 55V290M400 55V290"/>
+  </g>
+  <path d="M70 290L510 55" fill="none" stroke="#138ef2" stroke-width="4"/>
+  <path d="M70 290L510 55" fill="none" stroke="#a9c3e2" stroke-width="1" stroke-dasharray="5 6" opacity=".8"/>
+  <g fill="#9aacc6" font-family="Arial" font-size="11">
+    <text x="70" y="309" text-anchor="middle">0</text><text x="180" y="309" text-anchor="middle">0.25</text><text x="290" y="309" text-anchor="middle">0.50</text><text x="400" y="309" text-anchor="middle">0.75</text><text x="510" y="309" text-anchor="middle">1</text>
+    <text x="58" y="294" text-anchor="end">0</text><text x="58" y="235" text-anchor="end">0.25</text><text x="58" y="176" text-anchor="end">0.50</text><text x="58" y="117" text-anchor="end">0.75</text><text x="58" y="59" text-anchor="end">1</text>
+    <text x="290" y="340" text-anchor="middle">False acceptance rate (FAR)</text>
+    <text transform="translate(18 172) rotate(-90)" text-anchor="middle">True acceptance rate</text>
+  </g>
+  <circle cx="290" cy="172" r="5" fill="#e0d0a0"/><text x="301" y="166" fill="#e0d0a0" font-family="Arial" font-size="11">Interpolated EER 0.50</text>
+</svg>

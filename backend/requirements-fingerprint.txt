@@ -1,0 +1,7 @@
+# Dataset audit, pair features, template candidates, and SVM research use the
+# base backend requirements. Install requirements-fingerprint-deeprint.txt in
+# the active backend environment to enable the separately scoped local encoder.
+# No encoder/checkpoint-specific dependencies are added until the exact official
+# inference implementation and checkpoint have been reviewed and pinned.
+# Install the base backend environment with: pip install -r requirements.txt
+# Preserve ECAPA compatibility by using requirements-ecapa.txt in its dedicated env.

@@ -1,0 +1,32 @@
+.face-verification-page{display:flex;flex-direction:column;gap:12px;min-width:0}
+.face-mode-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:7px;border:1px solid #203754;background:#020914}
+.face-mode-switch button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px;border:1px solid transparent;background:transparent;color:#94a9bf;font:10px var(--mono);letter-spacing:.35px;cursor:pointer}
+.face-mode-switch button.active{border-color:#315778;background:linear-gradient(100deg,#0d2941,#091526);color:#e0d0a0}
+.face-mode-switch button:hover{border-color:#3a5776}
+.claimed-person-select{display:flex;flex-direction:column;gap:7px;margin:12px 0;color:#9aadc1;font-size:10px}
+.claimed-person-select select{min-height:38px;padding:8px 10px;border:1px solid #304870;border-radius:3px;background:#020b16;color:#e3e9f1}
+.selected-verification-person{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px;padding:9px 10px;border:1px solid #233858;background:#020a14;color:#8fa2b8;font-size:10px}
+.selected-verification-person b{color:#e0d0a0}.selected-verification-person code{color:#a7bad0;font:10px var(--mono)}
+.auto-camera-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.auto-scan-preview{position:relative;overflow:hidden;background:#00040a}
+.auto-scan-preview video{display:block;width:100%;height:100%;min-height:260px;max-height:410px;object-fit:cover;transform:scaleX(-1)}
+.auto-scan-preview.state-locked .guide-box,.auto-scan-preview.state-verifying .guide-box{border-color:#e0d0a0;box-shadow:0 0 12px #e0d0a055}
+.auto-scan-preview.state-accepted .guide-box{border-color:#72c9a4}
+.auto-scan-preview.state-rejected .guide-box,.auto-scan-preview.state-error .guide-box{border-color:#c47b82}
+.auto-scan-preview .preview-status{z-index:3}
+.verification-state-band{display:flex;align-items:center;gap:8px;margin:10px 0;padding:9px 10px;border:1px solid #263b57;background:#030b16;color:#b7c7d7;font:9px var(--mono);letter-spacing:.5px}
+.verification-state-band i{width:7px;height:7px;border-radius:50%;background:#71839a}
+.verification-state-band.state-searching i,.verification-state-band.state-detected i{background:#7198c0;box-shadow:0 0 7px #7198c077}
+.verification-state-band.state-locked i,.verification-state-band.state-verifying i{background:#e0d0a0;box-shadow:0 0 7px #e0d0a066}
+.verification-state-band.state-accepted i{background:#72c9a4}.verification-state-band.state-rejected i,.verification-state-band.state-error i{background:#c47b82}
+.decision-wait{display:flex;align-items:center;gap:10px;min-height:100px;padding:16px;border:1px solid #1d3149;background:#030b16;color:#91a6bd;line-height:1.55}
+.decision-wait svg{flex:0 0 auto;color:#7899ba}
+.manual-face-upload{display:flex;flex-direction:column;gap:10px;margin-top:14px;padding:12px;border:1px solid #263d59;background:linear-gradient(150deg,#061527,#020912)}
+.manual-face-drop{position:relative;display:flex;min-height:96px;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px dashed #3a5878;background:#020a14;color:#b7c5d4;cursor:pointer}
+.manual-face-drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.manual-face-drop svg{color:#83a8cd}.manual-face-drop b{font-size:11px}.manual-face-drop small{color:#8195ad;font-size:9px}
+.manual-face-preview{display:block;max-width:100%;width:100%;max-height:360px;object-fit:contain;background:#00040a;border:1px solid #294767}
+.manual-face-file{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#a4b4c7;font-size:10px;overflow-wrap:anywhere}
+.manual-verify-button{min-height:42px;letter-spacing:1px}.manual-face-error{margin:0;padding:9px;border:1px solid #70424a;background:#160b10;color:#e5a9ad;font-size:10px}
+.decision-wait.state-accepted{border-color:#37644f;color:#acd2bd}.decision-wait.state-rejected,.decision-wait.state-error{border-color:#69434a;color:#d6a2a7}
+@media(max-width:760px){.face-mode-switch{grid-template-columns:1fr}.auto-scan-preview video{min-height:220px}.auto-camera-actions>*{flex:1 1 auto}}

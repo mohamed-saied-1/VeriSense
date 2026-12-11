@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+  <title id="title">Original face SVM FAR and FRR by threshold</title>
+  <desc id="desc">All test scores are 0.436901. Just above this score FAR is zero and FRR is one; at or below it FAR is one and FRR is zero. Interpolated EER is 0.50 but is not an attainable empirical threshold.</desc>
+  <rect width="560" height="360" fill="#071326"/>
+  <text x="280" y="28" text-anchor="middle" fill="#e8eef8" font-family="Arial" font-size="16">Face SVM FAR / FRR by threshold</text>
+  <g stroke="#273c5b" stroke-width="1">
+    <path d="M70 55V290H510"/><path d="M70 231H510M70 172H510M70 113H510M180 55V290M290 55V290M400 55V290"/>
+  </g>
+  <path d="M70 55H290V290" fill="none" stroke="#138ef2" stroke-width="4"/>
+  <path d="M70 290H290V55" fill="none" stroke="#8c68cf" stroke-width="4"/>
+  <path d="M290 290V55" fill="none" stroke="#e0d0a0" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="290" cy="172" r="5" fill="#e0d0a0"/>
+  <g fill="#9aacc6" font-family="Arial" font-size="11">
+    <text x="70" y="309" text-anchor="middle">0.4368</text><text x="290" y="309" text-anchor="middle">0.436901</text><text x="510" y="309" text-anchor="middle">0.4370</text>
+    <text x="58" y="294" text-anchor="end">0</text><text x="58" y="176" text-anchor="end">0.50</text><text x="58" y="59" text-anchor="end">1</text>
+    <text x="290" y="340" text-anchor="middle">Decision threshold · all scores = 0.4369010708</text>
+    <text transform="translate(18 172) rotate(-90)" text-anchor="middle">Rate</text>
+  </g>
+  <g font-family="Arial" font-size="11"><text x="390" y="72" fill="#138ef2">FAR</text><text x="430" y="72" fill="#8c68cf">FRR</text><text x="205" y="91" fill="#e0d0a0">linear interpolation only</text></g>
+</svg>

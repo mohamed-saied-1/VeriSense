@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a scoped enhancement.
+title: "[Feature]: "
+labels: [enhancement, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Project area
+      options:
+        - Face
+        - Fingerprint
+        - Speaker verification
+        - Voice commands
+        - Early Fusion (research-only)
+        - Backend / API
+        - Frontend / UX
+        - Developer tooling
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Responsible data handling
+      options:
+        - label: This proposal does not require publishing private biometric data or credentials.
+          required: true
